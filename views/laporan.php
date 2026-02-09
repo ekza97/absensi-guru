@@ -1,4 +1,4 @@
-<?php hakAkses(['admin', 'wali_kelas', 'guru']) ?>
+<?php hakAkses(['admin']) ?>
 <?php
     date_default_timezone_set("Asia/Jayapura");
 

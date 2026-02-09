@@ -1,4 +1,4 @@
-<?php hakAkses(['admin','wali_kelas']) ?>
+<?php hakAkses(['admin']) ?>
 <script>
 function aktifkanAccount(id) {
     $('#levelModal').modal('show');

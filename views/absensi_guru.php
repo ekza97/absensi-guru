@@ -1,4 +1,5 @@
 <?php
+hakAkses(['guru']);
 // 1. Ambil ID Pengguna dari Session
 $id_pengguna_login = $_SESSION['iduser'];
 
